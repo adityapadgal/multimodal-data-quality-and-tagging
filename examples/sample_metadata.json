@@ -1,0 +1,190 @@
+[
+  {
+    "dataset_id": "autonomous_vehicle_highway_001",
+    "file_path": "/data/sensors/highway/lidar_001.pcd",
+    "file_size_bytes": 15728640,
+    "file_type": "pcd",
+    "tags": {
+      "driving_condition": "sunny",
+      "location": "highway_101_sunnyvale",
+      "weather": "clear",
+      "time_of_day": "afternoon",
+      "vehicle_id": "vehicle_001",
+      "route_id": "route_highway_001",
+      "scenario": "highway",
+      "speed_zone": "65mph",
+      "traffic_density": "medium",
+      "data_quality": "high"
+    },
+    "sensor_data": {
+      "lidar_points": 1547832,
+      "camera_resolution": "3840x2160",
+      "gps_accuracy": 1.2,
+      "speed_kmh": 105.6,
+      "temperature_c": 24.5,
+      "humidity_percent": 45,
+      "camera_iso": 200,
+      "visibility_meters": 15000,
+      "radar_targets": 12,
+      "imu_frequency_hz": 100
+    },
+    "source_system": "vehicle_001_data_logger",
+    "ingestion_batch_id": "batch_20231201_highway_001"
+  },
+  {
+    "dataset_id": "autonomous_vehicle_urban_002",
+    "file_path": "/data/sensors/urban/camera_001.mp4",
+    "file_size_bytes": 524288000,
+    "file_type": "mp4",
+    "tags": {
+      "driving_condition": "rain",
+      "location": "downtown_palo_alto",
+      "weather": "rainy",
+      "time_of_day": "evening",
+      "vehicle_id": "vehicle_002",
+      "route_id": "route_urban_002",
+      "scenario": "urban",
+      "speed_zone": "25mph",
+      "traffic_density": "high",
+      "data_quality": "medium",
+      "intersection_type": "signalized",
+      "pedestrian_activity": "high"
+    },
+    "sensor_data": {
+      "camera_resolution": "1920x1080",
+      "camera_fps": 30,
+      "gps_accuracy": 3.8,
+      "speed_kmh": 32.2,
+      "temperature_c": 18.2,
+      "humidity_percent": 78,
+      "camera_iso": 800,
+      "visibility_meters": 200,
+      "windshield_wiper_active": true,
+      "headlights_on": true
+    },
+    "source_system": "vehicle_002_camera_system",
+    "ingestion_batch_id": "batch_20231201_urban_002"
+  },
+  {
+    "dataset_id": "autonomous_vehicle_parking_003",
+    "file_path": "/data/sensors/parking/ultrasonic_001.json",
+    "file_size_bytes": 2048,
+    "file_type": "json",
+    "tags": {
+      "driving_condition": "sunny",
+      "location": "shopping_mall_parking",
+      "weather": "clear",
+      "time_of_day": "morning",
+      "vehicle_id": "vehicle_003",
+      "route_id": "route_parking_003",
+      "scenario": "parking",
+      "parking_type": "perpendicular",
+      "data_quality": "high"
+    },
+    "sensor_data": {
+      "ultrasonic_sensors": 8,
+      "min_distance_cm": 15,
+      "max_distance_cm": 400,
+      "gps_accuracy": 2.1,
+      "speed_kmh": 5.5,
+      "temperature_c": 22.0,
+      "steering_angle_deg": -15.5,
+      "parking_space_width_cm": 250,
+      "parking_space_length_cm": 500
+    },
+    "source_system": "vehicle_003_parking_assist",
+    "ingestion_batch_id": "batch_20231201_parking_003"
+  },
+  {
+    "dataset_id": "weather_conditions_dataset_004",
+    "file_path": "/data/sensors/weather/fog_lidar_001.pcd",
+    "file_size_bytes": 8912345,
+    "file_type": "pcd",
+    "tags": {
+      "driving_condition": "fog",
+      "location": "san_francisco_bay_bridge",
+      "weather": "foggy",
+      "time_of_day": "morning",
+      "vehicle_id": "vehicle_004",
+      "route_id": "route_bridge_004",
+      "scenario": "highway",
+      "visibility_category": "low",
+      "data_quality": "medium"
+    },
+    "sensor_data": {
+      "lidar_points": 892341,
+      "camera_resolution": "2560x1440",
+      "gps_accuracy": 4.2,
+      "speed_kmh": 72.3,
+      "temperature_c": 12.8,
+      "humidity_percent": 95,
+      "camera_iso": 1600,
+      "visibility_meters": 50,
+      "fog_density": "dense",
+      "lidar_return_intensity_avg": 0.3
+    },
+    "source_system": "vehicle_004_weather_logger",
+    "ingestion_batch_id": "batch_20231201_weather_004"
+  },
+  {
+    "dataset_id": "night_driving_dataset_005",
+    "file_path": "/data/sensors/night/thermal_camera_001.avi",
+    "file_size_bytes": 734003200,
+    "file_type": "avi",
+    "tags": {
+      "driving_condition": "clear",
+      "location": "rural_highway_280",
+      "weather": "clear",
+      "time_of_day": "night",
+      "vehicle_id": "vehicle_005",
+      "route_id": "route_rural_005",
+      "scenario": "highway",
+      "lighting_conditions": "minimal_street_lighting",
+      "data_quality": "high"
+    },
+    "sensor_data": {
+      "thermal_camera_resolution": "640x480",
+      "thermal_camera_fps": 25,
+      "gps_accuracy": 1.8,
+      "speed_kmh": 88.7,
+      "temperature_c": 8.5,
+      "humidity_percent": 62,
+      "thermal_range_c": [-10, 50],
+      "infrared_illumination": true,
+      "headlight_type": "led_adaptive"
+    },
+    "source_system": "vehicle_005_night_vision",
+    "ingestion_batch_id": "batch_20231201_night_005"
+  },
+  {
+    "dataset_id": "construction_zone_dataset_006",
+    "file_path": "/data/sensors/construction/multi_sensor_001.bag",
+    "file_size_bytes": 1073741824,
+    "file_type": "bag",
+    "tags": {
+      "driving_condition": "construction_zone",
+      "location": "highway_85_construction",
+      "weather": "sunny",
+      "time_of_day": "afternoon",
+      "vehicle_id": "vehicle_006",
+      "route_id": "route_construction_006",
+      "scenario": "construction",
+      "lane_changes_required": true,
+      "construction_type": "road_widening",
+      "data_quality": "high"
+    },
+    "sensor_data": {
+      "lidar_points": 1623847,
+      "camera_resolution": "1920x1080",
+      "radar_targets": 25,
+      "gps_accuracy": 2.3,
+      "speed_kmh": 45.2,
+      "temperature_c": 28.7,
+      "construction_cones_detected": 18,
+      "worker_detection_count": 3,
+      "lane_width_variation_cm": 50
+    },
+    "source_system": "vehicle_006_construction_monitor",
+    "ingestion_batch_id": "batch_20231201_construction_006"
+  }
+]
